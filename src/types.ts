@@ -67,7 +67,7 @@ export type LabyrinthPhase =
 
 export interface TestResult {
   name: string;
-  status: 'passed' | 'failed' | 'pending';
+  status: 'passed' | 'failed' | 'pending' | 'running';
   error?: string;
   leakageTrace?: string;
 }
